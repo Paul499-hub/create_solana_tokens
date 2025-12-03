@@ -1,0 +1,5 @@
+packages:
+  - packages/*
+
+overrides:
+  pkite: link:../root/.local/share/pnpm/global/5/node_modules/pkite

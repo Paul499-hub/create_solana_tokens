@@ -1,0 +1,29 @@
+{
+  "name": "devtoken",
+  "version": "1.0.0",
+  "description": "",
+  "private": true,
+  "scripts": {
+    "execute_chain": "tsx orchestrator.ts"
+  },
+  "packageManager": "pnpm@10.15.1",
+  "devDependencies": {
+    "@types/node": "^24.3.1",
+    "ts-node": "^10.9.2",
+    "tsx": "^4.20.5",
+    "typescript": "^5.9.2"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.2",
+    "execa": "^9.6.0",
+    "pkite": "link:packages/pkite"
+  },
+  "type":"module",
+  
+  "pnpm": {
+    "overrides": {
+      "unicorn-magic": "0.3.0"
+    }
+  }
+
+}

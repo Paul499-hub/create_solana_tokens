@@ -1,0 +1,31 @@
+{
+  "name": "token_minter",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.ts",
+  "scripts": {
+    "execute": "tsx index.ts"
+  },
+  "type": "module",
+  "dependencies": {
+    "@solana-program/compute-budget": "^0.7.0",
+    "@solana-program/memo": "^0.7.0",
+    "@solana-program/system": "^0.7.0",
+    "@solana-program/token": "^0.5.1",
+    "@solana-program/token-2022": "^0.4.0",
+    "@solana/assertions": "^2.0.1-canary-20241114225255",
+    "@solana/errors": "^2.0.1-canary-20241114225255",
+    "@solana/kit": "^2.3.0",
+    "@solana/transaction-confirmation": "^2.0.0",
+    "@solana/web3.js": "^1.98.4",
+    "dotenv": "^16.4.5",
+    "pkite": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/node": "^20.17.52",
+    "prettier": "^3.0.3",
+    "tsup": "^8.3.6",
+    "tsx": "^4.20.5",
+    "typescript": "^5.5.4"
+  }
+}

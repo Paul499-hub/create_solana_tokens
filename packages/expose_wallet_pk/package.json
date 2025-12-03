@@ -1,0 +1,14 @@
+{
+  "name": "expose_wallet_pk",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.ts",
+  "scripts": {
+    "execute": "tsx index.ts"
+  },
+  "type": "module",
+  "packageManager": "pnpm@10.15.1",
+  "dependencies": {
+    "bs58": "^6.0.0"
+  }
+}

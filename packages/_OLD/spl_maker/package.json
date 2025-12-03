@@ -1,0 +1,16 @@
+{
+  "name": "spl_maker",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.ts",
+  "type": "module",
+  "scripts": {
+    "execute": "node b.mjs"
+  },
+  "dependencies": {
+    "@solana/kit": "2.3.0",
+    "create_spl_token": "workspace:*",
+    "load_wallet_from_env": "workspace:*",
+    "solana-kite": "1.5.4"
+  }
+}

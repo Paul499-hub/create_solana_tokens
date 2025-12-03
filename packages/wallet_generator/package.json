@@ -1,0 +1,14 @@
+{
+  "name": "wallet_generator",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "execute": "node b.mjs"
+  },
+  "dependencies": {
+    "@solana/kit": "2.3.0",
+    "solana-kite": "1.5.4"
+  }
+}

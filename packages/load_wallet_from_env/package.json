@@ -1,0 +1,10 @@
+{
+  "name": "load_wallet_from_env",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.ts",
+  "type": "module",
+  "dependencies": {
+    "@solana/kit": "2.3.0"
+  }
+}

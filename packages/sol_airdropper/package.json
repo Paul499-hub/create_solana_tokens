@@ -1,0 +1,13 @@
+{
+  "name": "sol_airdropper",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.ts",
+  "type": "module",
+  "scripts": {
+    "execute": "tsx index.ts"
+  },
+  "dependencies": {
+    "@solana/kit": "2.3.0"
+  }
+}

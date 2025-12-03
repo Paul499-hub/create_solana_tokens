@@ -1,0 +1,16 @@
+{
+  "name": "orca",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "execute": "tsx index.ts"
+  },
+  "type": "module",
+  "packageManager": "pnpm@10.15.1",
+  "dependencies": {
+    "@orca-so/whirlpools": "^4.0.0",
+    "@solana/kit": "2.3.0",
+    "bs58": "^6.0.0"
+  }
+}
